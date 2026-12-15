@@ -7,10 +7,10 @@ Listedeki her kullanıcının altına **gönderi · takip · takipçi** sayılar
 ## Özellikler
 
 - **İstatistik satırı:** Her kullanıcı adının altında gönderi, takip edilen ve takipçi sayısı görünür.
-- **Anahtar kelime filtresi:** Kullanıcı adı ve isim üzerinde arama yapar.
+- **Kelime filtresi:** Kullanıcı adında veya isminde geçen kelimeye sahip hesapları gizler (ör. `bot`, `free`).
 - **Sayısal filtreler:** En az / en fazla gönderi, takipçi ve takip sayısı.
 - **Takip / takipçi oranı:** En fazla takip/takipçi oranına göre filtreler. Bot ve sahte hesapları ayıklamak için işe yarar.
-- Hesap bilgisi istemez, dışarıya veri göndermez. Her şey tarayıcında çalışır.
+- Hesap bilgisi istemez. Yalnızca instagram.com'a istek atar, başka hiçbir yere veri göndermez. Sayılar ve filtre ayarların tarayıcıda saklanır.
 
 ## Kurulum (derlemeye gerek yok)
 
@@ -63,7 +63,7 @@ Kodu değiştirdikten sonra `chrome://extensions` sayfasında eklentinin ↻ dü
 
 # English
 
-**IG Liste Plus** is an unofficial Chrome (MV3) extension that adds *posts · following · followers* counts under every user in Instagram's followers/following lists, with keyword, numeric and following/followers-ratio filters.
+**IG Liste Plus** is an unofficial Chrome (MV3) extension that adds *posts · following · followers* counts under every user in Instagram's followers/following lists, with hide-by-keyword, numeric and following/followers-ratio filters.
 
 **Install:** download `ig-liste-plus.zip` from [Releases](../../releases/latest), unzip it, open `chrome://extensions`, enable *Developer mode*, click *Load unpacked* and select the folder, then reload Instagram. No build step is needed.
 
