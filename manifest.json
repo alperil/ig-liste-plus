@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "IG Liste Plus",
+  "version": "0.1.0",
+  "description": "Instagram takipçi/takip listelerinde gönderi, takipçi ve takip sayılarını gösterir; kelimeye göre filtreler.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
