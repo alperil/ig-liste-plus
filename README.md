@@ -68,3 +68,7 @@ Kodu değiştirdikten sonra `chrome://extensions` sayfasında eklentinin ↻ dü
 **Install:** download `ig-liste-plus.zip` from [Releases](../../releases/latest), unzip it, open `chrome://extensions`, enable *Developer mode*, click *Load unpacked* and select the folder, then reload Instagram. No build step is needed.
 
 Not affiliated with Instagram or Meta. It relies on undocumented endpoints and may break at any time. Use at your own risk.
+
+## Lisans
+
+[MIT](LICENSE)
